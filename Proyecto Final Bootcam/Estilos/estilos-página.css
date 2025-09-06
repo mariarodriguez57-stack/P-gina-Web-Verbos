@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+ background: linear-gradient(to right, #d5c3e7, #b5c1d4);
+
+}
+
+/* Ajuste de imágenes de tarjetas */
+.card-img-container {
+  height: 200px;            
+  overflow: hidden;        
+  display: flex;
+  justify-content: center;
+  align-items: center;
+background-color: #f3e5f5;
+  border: 1px solid #8e2de2;
+}
+
+.card-img-container img {
+  max-height: 110%;
+  max-width: 100%;
+  object-fit: contain;  
+  padding: 10px
+  
+    
+}
+.card-body{
+background-color: #f3e5f5;
+  border: 1px solid #8e2de2;
+}
+
+
+
+
+
+/* HEADER TODA LA PAGINA ESTILOS  */
+.custom-navbar {
+  background: linear-gradient(to right, #200f44, #8e2de2);
+  z-index: 1050; 
+}
+
+/* Logo */
+.navbar-brand img {
+  height: 50px;
+  width: auto;
+}
+.navbar-nav .nav-link {
+  font-weight: 500;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+.navbar-nav .nav-link.active {
+  background: rgba(255, 255, 255, 0.3);
+  font-weight: bold;
+}
+
+/* FOOTER TODA LA PAGINA ESTILOS  */
+.bg-footer {
+  background-color: #1a237e;
+  color: white;
+}
+
+/* --- CSS mínimo solo para el flip y detalles de maquetación
+TARGETAS VERBOS --- */
+    .flip-card { perspective: 1000px; }
+    .flip-card-inner {
+      position: relative; width: 100%; height: 170px;
+      transition: transform .6s; transform-style: preserve-3d;
+    }
+    .flip-card:hover .flip-card-inner,
+    .flip-card:focus-within .flip-card-inner { transform: rotateY(180deg); }
+    .flip-card-front, .flip-card-back {
+      position: absolute; inset: 0; backface-visibility: hidden;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      border: 1px solid #0d6efd; border-radius: .5rem; padding: .75rem; background: #fff; text-align: center;
+    }
+    .flip-card-back { transform: rotateY(180deg); background: #e9f2ff; }
+    .flip-card img { max-width: 40px; height: auto; }
+    .logo { height: 50px; width: auto; }
+    .inline-input { display: inline-block; width: 140px; max-width: 40vw; }
+
+
+
+/* PASAPALABRA  */
+    #wordSearchContainer {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 4px;
+    max-width: 500px;
+    margin: 20px auto;
+    border: 2px solid #82bbd8;
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#wordSearchContainer div {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fafafa;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #546e7a;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#wordSearchContainer div:hover {
+    background-color: #e0f7fa;
+}
+
+#wordSearchContainer div.selected {
+    background-color: #ffd54f;
+}
+
+#wordSearchContainer div.found {
+    background-color: #a5d6a7;
+    color: #ffffff;
+}
+
+.wordsList {
+    margin: 20px auto;
+    max-width: 80vw;
+    padding: 15px;
+    background-color: #f1f8e9;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.wordsList div {
+    padding: 10px 20px;
+    margin: 8px;
+    background-color: #cfd8dc;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #37474f;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.wordsList div.found {
+    background-color: #aed581;
+    color: #ffffff;
+    text-decoration: line-through;
+}
+
+.wordsList div.found::after {
+    content: ' ✔️';
+    color: #ffffff;
+    font-weight: bold;
+    margin-left: 8px;
+}
